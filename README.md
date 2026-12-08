@@ -43,7 +43,7 @@
 ### 04｜AI 产品工作流 Skills
 
 <!-- SKILLS:PROFILE:START -->
-将产品工作中的方法整理成 13 项可复用 Skill，明确输入材料、执行步骤、输出格式与质量要求。
+将产品工作中的方法整理成 14 项可复用 Skill，明确输入材料、执行步骤、输出格式与质量要求。
 
 **能力关键词：** AI 协作 · 结构化研究 · 工作流设计 · 质量检查
 
@@ -62,6 +62,7 @@
 | [商品试吃标注数据评测](https://github.com/ydliew25-lang/skill-gpt/blob/main/skills/audit-sampling-annotations/SKILL.md) | 通过原文和标签双向核对，识别错漏并明确待裁决事项 |
 | [搭建试吃活动数据平台](https://github.com/ydliew25-lang/skill-gpt/blob/main/skills/build-sampling-dashboard/SKILL.md) | 搭建多门店试吃数据平台，让品牌、零售和内部团队从结论追溯到标注与原话 |
 | [沉浸式跑步 Vlog 剪辑](https://github.com/ydliew25-lang/skill-gpt/blob/main/skills/edit-race-vlog/SKILL.md) | 把跑步 Vlog 剪辑做成可复用工作流，通过帧级节点表同步画面、重音与章节 |
+| [高中语文专题讲义备课](https://github.com/ydliew25-lang/skill-gpt/blob/main/skills/prepare-chinese-handouts/SKILL.md) | 把三轮人工校对提炼为备课清单，从教师定稿生成保留讲解与例题的学生版 |
 
 [进入完整 Skill 仓库](https://github.com/ydliew25-lang/skill-gpt)
 
