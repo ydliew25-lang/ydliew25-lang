@@ -40,7 +40,15 @@
 
 [查看机器人控制台原型](https://robot-pad-preview-26.exact-orbit-1279.chatgpt.site)
 
-### 04｜AI 产品工作流 Skills
+### 04｜Vibe Learning Codex · Mac 版
+
+我想在 Mac 上用自己的 ChatGPT 账号体验 [Tasihi89 的 Vibe Learning](https://github.com/Tasihi89/vibe-learning)，安装时却卡在了 Claude Code 这一步。于是我借助 AI 把模型调用适配到 Codex，并把依赖检查、登录引导和启动流程整合到一个安装脚本里。
+
+以「为什么同一个人在视频里会被数两次？」为例，可以先看分步图解，选中「跟踪 ID」继续追问，再用自己的话复述。这个版本保留了原项目的学习方式，把标题和首答合并为一次模型请求，学习记录保存在本机。
+
+[查看图解示例](https://ydliew25-lang.github.io/#vibe-learning) ｜ [安装说明与源码](https://github.com/ydliew25-lang/skill-gpt/tree/main/packages/vibe-learning-codex-mac) ｜ [下载 Mac 版 ZIP](https://github.com/ydliew25-lang/skill-gpt/raw/refs/heads/main/packages/vibe-learning-codex-mac/Vibe-Learning-Codex-Mac-v1.0.0.zip)
+
+### 05｜AI 产品工作流 Skills
 
 <!-- SKILLS:PROFILE:START -->
 将产品工作中的方法整理成 14 项可复用 Skill，明确输入材料、执行步骤、输出格式与质量要求。
@@ -74,6 +82,8 @@
 
 ## 作品说明
 
-App、试吃活动数据平台与机器人控制台展示的是交互原型，具体功能以演示页面实际实现为准。
+「不许练！」和「练食日记」、试吃活动数据平台与机器人控制台均为交互原型。
+
+Vibe Learning Codex 已在隔离环境中测试安装流程与模拟问答，尚未在实体 Mac 上验证真实账号登录和问答。使用时需要联网，并消耗账号的 Codex 额度。
 
 Skills 是可复用的 AI 工作流程规范，执行时需要结合相应的模型与工具环境。
